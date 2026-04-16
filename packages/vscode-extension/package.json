@@ -140,11 +140,6 @@
         "title": "Resolve Conflict",
         "icon": "$(warning)"
       },
-      {
-        "command": "n8n.spacer",
-        "title": "n8n Spacer",
-        "icon": "res/spacer.png"
-      }
     ],
     "menus": {
       "view/title": [
@@ -164,13 +159,8 @@
           "when": "view == n8n-explorer.workflows && n8n.state == initialized"
         },
         {
-          "command": "n8n.spacer",
-          "group": "navigation@3",
-          "when": "view == n8n-explorer.workflows"
-        },
-        {
           "command": "n8n.configure",
-          "group": "navigation@4",
+          "group": "navigation@10",
           "when": "view == n8n-explorer.workflows"
         }
       ],
